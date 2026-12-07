@@ -106,10 +106,10 @@ Scan the QR code below on your iPhone to install and test **Nafas** via Apple Te
 
 **Held-out test results (2,200 synthetic rows)**
 
-| Model | Accuracy | Weighted F1 | Attack Recall |
+| Model | Accuracy | Weighted F1 |
 |---|---|---|---|
-| Random Forest (production) | 0.838 | 0.837 | 0.76 |
-| XGBoost (baseline) | 0.841 | 0.840 | 0.76 |
+| Random Forest (production) | 0.838 | 0.837 |
+| XGBoost (baseline) | 0.841 | 0.840 | 
 
 ## Security
 
